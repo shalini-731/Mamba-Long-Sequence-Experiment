@@ -1,0 +1,8 @@
+{
+    "total_records": 145362,
+    "train_end": 101753,
+    "validation_end": 123557,
+    "train_percentage": 70,
+    "validation_percentage": 15,
+    "test_percentage": 15
+}
